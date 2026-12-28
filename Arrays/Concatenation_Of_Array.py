@@ -34,3 +34,23 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+
+# 3 different approaches to concatenate an array with itself in Python
+
+# Time Complexity:
+# - getConcatenation: O(n)
+# - getConcatenationOptimized1: O(n)
+# - returnConcatenationOptimized2: O(n)
+
+# Space Complexity:
+# - getConcatenation: O(n)
+# - getConcatenationOptimized1: O(n)
+# - returnConcatenationOptimized2: O(n)
+
+# Space is always O(n) because we are creating a new array of size 2 * n.
+
+# Best approach is to have the array initialized with 0's and of size 2 * n, and then find 
+# the elements from the original array and place them in the correct positions. This avoids
+# the overhead of repeated appends and is more efficient in practice.
