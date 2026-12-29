@@ -1,6 +1,3 @@
-from typing import Any
-
-
 class Solution:
     def twoSumBruteForce(self, nums: list[int], target: int) -> list[int]:
         for i in range(len(nums)):

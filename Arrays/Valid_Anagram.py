@@ -1,6 +1,3 @@
-from typing import Any
-
-
 class Solution:
     def solveBruteForce1(self, s: str, t: str) -> bool:
         if len(s)!=len(t):

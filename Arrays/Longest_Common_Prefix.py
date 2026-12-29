@@ -1,6 +1,3 @@
-from typing import Any
-
-
 class Solution:
     def longestCommonPrefixBruteForce(self, strs: list[str]) -> str:
         if not strs:
